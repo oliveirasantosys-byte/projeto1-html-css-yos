@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Arial:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.main {
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.4) 50%), url('./img/rafael-peier-g9iF73UxIpU-unsplash.jpg');
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Estilização da Navbar */
+.navbar {
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+}
+
+.logo h2 {
+    color: #ff7200;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+.logo span {
+    color: #fff;
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+.menu ul {
+    display: flex;
+}
+
+.menu ul li {
+    list-style: none;
+    margin-left: 62px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.4s ease;
+}
+
+.menu ul li a:hover {
+    color: #ff7200;
+}
+
+.search-box {
+    display: flex;
+}
+
+.search-box input {
+    background: transparent;
+    border: 1px solid #ff7200;
+    color: #fff;
+    border-right: none;
+    font-size: 16px;
+    padding: 10px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+    width: 200px;
+    outline: none;
+}
+
+.search-box button {
+    width: 100px;
+    background: #ff7200;
+    border: 1px solid #ff7200;
+    color: #fff;
+    font-size: 15px;
+    padding: 10px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.search-box button:hover {
+    color: #000;
+}
+
+.content-container {
+    width: 1200px;
+    height: auto;
+    margin: auto;
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-box {
+    width: 550px;
+    color: #fff;
+}
+
+.info-box h1 {
+    font-size: 55px;
+    letter-spacing: 2px;
+    line-height: 70px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.info-box span {
+    color: #ff7200;
+}
+
+.info-box .description {
+    padding-left: 5px;
+    padding-bottom: 25px;
+    font-family: sans-serif;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+    margin-top: 20px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.9);
+}
+
+.btn-join {
+    width: 180px;
+    height: 45px;
+    background: #ff7200;
+    border: none;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #000;
+    font-weight: bold;
+    transition: 0.4s ease;
+}
+
+.btn-join:hover {
+    background: #fff;
+}
+
+.login-card {
+    width: 350px;
+    height: 480px;
+    background: rgba(0, 0, 0, 0.85);
+    border-radius: 10px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-card h2 {
+    width: 100%;
+    background: #fff;
+    color: #ff7200;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.login-card form {
+    width: 100%;
+}
+
+.login-card input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #ff7200;
+    color: #fff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 20px;
+    padding-bottom: 5px;
+    outline: none;
+}
+
+.btn-login {
+    width: 100%;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    margin-top: 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #000;
+    font-weight: bold;
+    transition: 0.4s ease;
+}
+
+.btn-login:hover {
+    background: #fff;
+    color: #ff7200;
+}
+
+.register-text {
+    margin-top: 15px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.signup-link {
+    text-decoration: none;
+    color: #ff7200;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.login-with {
+    margin-top: 15px;
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icons a i {
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+
+.icons a i:hover {
+    color: #ff7200;
+}
